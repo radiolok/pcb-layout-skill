@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB Layout and Review"
+  short_description: "Place, route, and review PCBs in KiCad"
+  default_prompt: "Use $pcb-layout to review component placement, return paths, and routing one block at a time."
