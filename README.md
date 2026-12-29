@@ -81,3 +81,7 @@ The guide links to application notes from Texas Instruments, Analog Devices, STM
 ## Test the measurement tool
 
 Run `python tests/check_measure.py` with KiCad Python. The test creates two temporary boards and checks per-net measurements, signed deltas, single-board mode, overwrite protection, and input file integrity.
+
+## License
+
+The skill, scripts, and tests are licensed under the [BSD-3-Clause license](LICENSE). Third-party documents linked from the guide retain their own terms.
